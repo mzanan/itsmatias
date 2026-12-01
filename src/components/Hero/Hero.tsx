@@ -7,16 +7,14 @@ import { useShaderCanvas } from "@/hooks/useShaderCanvas";
 import { fadeInUp, staggerContainer } from "@/lib/motion";
 import { URLS } from "@/lib/urls";
 import { HeroStack } from "./HeroStack";
-import { useHero } from "./useHero";
 
 const STACK = ["Next.js", "React", "TypeScript", "Tailwind", "WebGL"];
-const LOCATION = { city: "Da Nang, Vietnam", timeZone: "Asia/Ho_Chi_Minh" };
+const LOCATION = "Argentina · Remote";
 const CURRENTLY = { label: "Money Tracker", href: URLS.money };
 const AVAILABILITY = "Remote or relocation";
 
 export const Hero = () => {
   const shaderRef = useShaderCanvas("hero");
-  const { clock } = useHero(LOCATION.timeZone);
 
   return (
     <section
@@ -84,15 +82,7 @@ export const Hero = () => {
               className="mt-12 grid grid-cols-[auto_1fr] gap-x-6 gap-y-3 font-mono text-xs"
             >
               <dt className="text-foreground/40">Based in</dt>
-              <dd className="text-muted-foreground">
-                {LOCATION.city}
-                <span
-                  className="ml-2 text-foreground/70"
-                  suppressHydrationWarning
-                >
-                  {clock ?? "--:--"}
-                </span>
-              </dd>
+              <dd className="text-muted-foreground">{LOCATION}</dd>
               <dt className="text-foreground/40">Open to</dt>
               <dd className="text-muted-foreground">{AVAILABILITY}</dd>
               <dt className="text-foreground/40">Building</dt>
