@@ -49,8 +49,8 @@
   },
   {
     "id": "links",
-    "label": "mySocials",
-    "href": "https://links.itsmatias.com",
+    "label": "Livemural",
+    "href": "https://livemural.app",
     "media": {
       "kind": "video",
       "src": "/videos/links.mp4"

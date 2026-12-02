@@ -49,17 +49,17 @@
   },
   {
     "id": "mysocials",
-    "title": "mySocials",
+    "title": "Livemural",
     "summary": "Link-in-bio pages with a custom URL, themes and click analytics.",
     "detail": "A locked design system: one accent used only as a thread, hierarchy by type and spacing.",
     "role": "Design, frontend, backend",
     "stack": [
       "Next.js",
-      "Turso",
+      "Neon Postgres",
       "Drizzle",
       "R2"
     ],
-    "url": "https://links.itsmatias.com",
+    "url": "https://livemural.app",
     "featured": false,
     "media": {
       "kind": "video",
@@ -116,8 +116,7 @@
         "Installable PWA, designed mobile-first at 375 px for daily use on the phone.",
         "Totals in any base currency, with per-account tabs and monthly and daily views.",
         "Automatic sync from Bybit, CSV import with a Wise preset, and import from a screenshot shared straight from the phone.",
-        "Cash account with withdrawals and exchanges, transfers between accounts, and reminders with a calendar feed.",
-        "An optional chat assistant that answers questions about your own data with your own AI key."
+        "Cash account with withdrawals and exchanges, transfers between accounts, and reminders with a calendar feed."
       ],
       "decisions": [
         {

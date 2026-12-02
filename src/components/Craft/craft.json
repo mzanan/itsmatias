@@ -71,15 +71,15 @@
   },
   {
     "id": "mysocials",
-    "name": "mySocials",
-    "url": "https://links.itsmatias.com",
+    "name": "Livemural",
+    "url": "https://livemural.app",
     "items": [
       {
         "id": "card-reveal",
         "title": "Profile scene reveal",
         "description": "The photo grid pops in tile by tile, and only once it has loaded does the profile card rise into place. Switching tabs swaps the background and replays the entrance, and the photos keep rotating.",
         "how": "onReady choreography with timeout fallback · loaded-prefix stagger · render-phase reset on tab change",
-        "href": "https://links.itsmatias.com/itsmatias",
+        "href": "https://livemural.app/itsmatias",
         "kind": "motion"
       },
       {
@@ -87,7 +87,7 @@
         "title": "Video wall entrance",
         "description": "Video tiles fade in while settling from a slight zoom, cascading across a justified layout on desktop and a masonry on mobile.",
         "how": "motion · custom justified-row algorithm",
-        "href": "https://links.itsmatias.com/itsmatias",
+        "href": "https://livemural.app/itsmatias",
         "kind": "motion"
       },
       {
@@ -95,7 +95,7 @@
         "title": "Accent-colored link glow",
         "description": "Hovering a link tints it with a soft glow in the creator's own accent color, while a chevron slides in.",
         "how": "per-profile CSS variable · color-mix(in oklab)",
-        "href": "https://links.itsmatias.com/itsmatias",
+        "href": "https://livemural.app/itsmatias",
         "kind": "micro"
       },
       {
@@ -103,7 +103,7 @@
         "title": "Drifting profile columns",
         "description": "Behind the sign-in form, columns of sample profile cards drift up and down in alternating directions and fade at the edges.",
         "how": "CSS keyframes · staggered durations · mask-image",
-        "href": "https://links.itsmatias.com",
+        "href": "https://livemural.app",
         "kind": "motion"
       },
       {
@@ -111,7 +111,7 @@
         "title": "Payment success celebration",
         "description": "After checkout, a party-popper icon spring-pops in with a twist while confetti bursts from both sides of the screen.",
         "how": "polling with timeout · motion spring · canvas-confetti",
-        "href": "https://links.itsmatias.com",
+        "href": "https://livemural.app",
         "kind": "micro"
       }
     ]

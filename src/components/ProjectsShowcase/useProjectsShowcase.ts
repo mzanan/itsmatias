@@ -75,7 +75,7 @@ export const useProjectsShowcase = () => {
       },
       {
         id: "3",
-        title: "Social Links",
+        title: "Livemural",
         url: URLS.links,
         media: { kind: "video", desktop: "/videos/links.mp4", mobile: "/videos/links-mobile.mp4" },
         description:
